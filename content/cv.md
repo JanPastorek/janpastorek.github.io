@@ -59,8 +59,11 @@ tags:
 
 ## Talks
 
-**Invited**
-![[output#invited talks]]
+**Invited conference talks**
+![[output#invited conference talks]]
+
+**On seminars by invitation**
+![[output#talks on seminars by invitation]]
 
 **Contributed**
 ![[output#contributed talks]]

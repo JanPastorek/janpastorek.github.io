@@ -189,8 +189,7 @@ Jedlička, P., Pastorek, J., Varchola, J. "Causation and emergence in neuroscien
 
 Pastorek, J., Sarto-Jackson, I. "Austrian Roots of Cognitive Science: An Interdisciplinary Analysis of Ernst Mach's Contributions." #cogsci #complex #ai
 
-### invited talks
-- Pastorek, J. (2026). Title to be announced, [Košický kombinatorický seminár](https://www.upjs.sk/prirodovedecka-fakulta/pracoviska/ustavy-pf/umat/vv/sem/kokos/), Košice, planned for 8.12.2026 #graphs
+### invited conference talks
 - Pastorek, J. (2026). "Mathematical Enterprise: Automated Exploration and Discovery at Scale", Plenary presentation at [MatFyz Connections 2026](https://fmph.uniba.sk/microsites/connections-fmfi/connections/plenarne-prezentacie/#c162744), Comenius University in Bratislava, 25.11.2026 · [Book of Abstracts](https://conference.uniba.sk/event/5/book-of-abstracts.pdf#page=37), p. 29 #aimath #ai #graphs
 	<details class="abstract-inline">
 	<summary>Abstract</summary>
@@ -202,6 +201,9 @@ Pastorek, J., Sarto-Jackson, I. "Austrian Roots of Cognitive Science: An Interdi
 	Finally, we discuss what truly makes a mathematical question interesting.
 	
 	</details>
+
+### talks on seminars by invitation
+- Pastorek, J. (2026). Title to be announced, [Košický kombinatorický seminár](https://www.upjs.sk/prirodovedecka-fakulta/pracoviska/ustavy-pf/umat/vv/sem/kokos/), Košice, planned for 8.12.2026 #graphs
 - Pastorek, J. (2026). "Hierarchy of Asymmetry of graphs", [Mirka Miller Combinatorics Webinar Series](http://combinatoricswiki.org/wiki/Mirka_Miller%27s_Combinatorics_Webinar_Series), 18.11.2026 #graphs #algebra #complex #symmetry #symmetry-breaking
 	<details class="abstract-inline">
 	<summary>Abstract</summary>
