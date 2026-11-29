@@ -30,15 +30,15 @@ Leading seminars, occasionally substituting on lectures at Comenius University
 From time to time I also gave a lecture in some of these courses. 
 #### 2026/2027
 - Winter semester: 
-	- 1-AIN-152-22 [Linear Algebra](https://github.com/JanPastorek/1-AIN-152-22-LinearAlgebra)
-	- 1-AIN-413 [Graphs, Graph Algorithms and Optimization](https://moodle.uniba.sk/enrol/index.php?id=2833)  | [GIT](https://github.com/JanPastorek/1-AIN-413-22-Graphs)
+	- 1-AIN-152-22 Linear Algebra | <a href="https://janpastorek.com/1-AIN-152-22-LinearAlgebra/docs/interactive/" target="_blank" rel="noopener noreferrer" data-router-ignore>Linear Algebra Lab</a>
+	- 1-AIN-413 [Graphs, Graph Algorithms and Optimization](https://moodle.uniba.sk/enrol/index.php?id=2833) | <a href="https://janpastorek.com/1-AIN-413-22-Graphs/seminars-2026/lab/" target="_blank" rel="noopener noreferrer" data-router-ignore>Graph Studio Lab</a> | [GIT](https://github.com/JanPastorek/1-AIN-413-22-Graphs)
 
 <details>
 <summary>Earlier semesters (2023–2026)</summary>
 
 #### 2025/2026
 - Winter semester: 
-	- 1-AIN-152-22 [Linear Algebra](https://github.com/JanPastorek/1-AIN-152-22-LinearAlgebra)
+	- 1-AIN-152-22 Linear Algebra
 	- 1-AIN-413 [Graphs, Graph Algorithms and Optimization](https://moodle.uniba.sk/enrol/index.php?id=2833)  | [GIT](https://github.com/JanPastorek/1-AIN-413-22-Graphs)
 - Summer semester: 
 	- 1-AIN-160 [Discrete Mathematics (2)](https://dai.fmph.uniba.sk/w?title=Discrete_Mathematics_2/en&setlang=en)
