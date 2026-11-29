@@ -189,8 +189,20 @@ Jedlička, P., Pastorek, J., Varchola, J. "Causation and emergence in neuroscien
 
 Pastorek, J., Sarto-Jackson, I. "Austrian Roots of Cognitive Science: An Interdisciplinary Analysis of Ernst Mach's Contributions." #cogsci #complex #ai
 
-### talks on seminars by invitation
-- Pastorek, J. (2026). "Hierarchy of Asymmetry of graphs", [Mirka Miller Combinatorics Webinar Series](http://combinatoricswiki.org/wiki/Mirka_Miller%27s_Combinatorics_Webinar_Series), planned for 18.11.2026 #graphs #algebra #complex #symmetry #symmetry-breaking
+### invited talks
+- Pastorek, J. (2026). Title to be announced, [Košický kombinatorický seminár](https://www.upjs.sk/prirodovedecka-fakulta/pracoviska/ustavy-pf/umat/vv/sem/kokos/), Košice, planned for 8.12.2026 #graphs
+- Pastorek, J. (2026). "Mathematical Enterprise: Automated Exploration and Discovery at Scale", Plenary presentation at [MatFyz Connections 2026](https://fmph.uniba.sk/microsites/connections-fmfi/connections/plenarne-prezentacie/#c162744), Comenius University in Bratislava, 25.11.2026 · [Book of Abstracts](https://conference.uniba.sk/event/5/book-of-abstracts.pdf#page=37), p. 29 #aimath #ai #graphs
+	<details class="abstract-inline">
+	<summary>Abstract</summary>
+	
+	OpenAI, Google DeepMind and Anthropic, along with their LLMs have undeniably demonstrated that math problem solving can be done at scale. Perhaps they will soon leave us no interesting open problems to work on. Yet, the true open frontier remains autonomous discovery, i.e., knowing which questions are worth asking in the first place. Left unconstrained, computational discovery systems do not fail by getting stuck. They fail by drowning researchers in an "avalanche of triviality," producing potentially millions of technically true but mathematically uninteresting statements. Can the search for interesting problems be automatized?
+	
+	We present results from our recent paper, where I introduce AutoGraphForge, a pipeline designed to autonomously hypothesize, refute, formalize, and verify conjectures in graph theory. The goal of this pipeline has been to find interesting conjectures that cannot be easily proved or disproved by such autonomous computational effort. To separate genuine mathematical interesting statements from combinatorial noise, the system couples counterexample-guided generation with a linear-programming novelty filter to eliminate consequences of a database of known theorems (knowledge base). It then subjects candidates to active counterexample search across hundreds of thousands of (extremal) graphs from our best graph-theoretical databases and by algorithms such as simulated annealing that modify graphs to find such counterexamples. The remaining statements are then exported to the Lean 4 proof assistant to be verified with the help of Lean automated theorem provers and LLMs. All partial results such as the effort spent and counterexamples are collected to help us look back and get insight. The hope is to get potentially interesting and somewhat computationally nontrivial statements worth further attention and research.
+	
+	Finally, we discuss what truly makes a mathematical question interesting.
+	
+	</details>
+- Pastorek, J. (2026). "Hierarchy of Asymmetry of graphs", [Mirka Miller Combinatorics Webinar Series](http://combinatoricswiki.org/wiki/Mirka_Miller%27s_Combinatorics_Webinar_Series), 18.11.2026 #graphs #algebra #complex #symmetry #symmetry-breaking
 	<details class="abstract-inline">
 	<summary>Abstract</summary>
 	
@@ -212,7 +224,7 @@ Pastorek, J., Sarto-Jackson, I. "Austrian Roots of Cognitive Science: An Interdi
 	In this talk, we discuss how these viewpoints of WL and partial automorphisms can be related. In particular, we review four different but equivalent perspectives on WL and show how they interact. After reviewing the necessary background, we revisit the $k$-dimensional WL algorithm and its logical characterization via bijective pebble games. From duplicator strategies in the bijective k-pebble game played on two copies of the same graph, one can collect all pebbled positions into a set of partial automorphisms of rank at most k. Among others, this set inherits back-and-forth extension properties from the underlying game.
 	
 	</details>
-- Pastorek, J. (2025). "Partial automorphisms and Asymmetric depth of not only sparse graphs." Košický kombinatorický seminár, 28.10.2025 #graphs #algebra #complex
+- Pastorek, J. (2025). "Partial automorphisms and Asymmetric depth of not only sparse graphs." [Košický kombinatorický seminár](https://www.upjs.sk/prirodovedecka-fakulta/pracoviska/ustavy-pf/umat/vv/sem/kokos/), 28.10.2025 #graphs #algebra #complex
 	<details class="abstract-inline">
 	<summary>Abstract</summary>
 	
