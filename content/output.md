@@ -266,11 +266,44 @@ Pastorek, J., Sarto-Jackson, I. "Austrian Roots of Cognitive Science: An Interdi
 	Although almost all graphs are known to be asymmetric — having no nontrivial global automorphisms — they may still possess local symmetries in the form of isomorphisms between induced subgraphs, i.e., partial automorphisms. We study such local symmetries via *asymmetric depth*, defined as $d(\Gamma) = n - k_{\max}(\Gamma)$, where $k_{\max}(\Gamma)$ is the maximum rank of a nontrivial partial automorphism of an $n$-vertex graph $\Gamma$. Continuing this line of work on specific graph classes, we prove a tight upper bound $d(\Gamma) \leq 5$ in the class of planar graphs and show that duals of IPR fullerenes can attain this extremal value: any fullerene whose dual achieves $d=5$ must satisfy the *isolated pentagon rule*, the smallest examples occurring on $90$ and $92$ vertices. Exhaustive computations up to $n = 120$ indicate that almost all IPR fullerenes are asymmetric with depth $4$, and those that fail to attain the maximum exhibit hidden, almost-global symmetries broken only locally. We extend the bound to surfaces of higher genus, obtaining $d(\Gamma) \leq 5 + \sqrt{1+48g}$. Paralleling Frucht's gadget technique, we construct an explicit family $\{A_h\}_{h \geq 2}$ by attaching columns of varying lengths of $h$-dimensional hypercubes to a central copy of $Q_h$, and prove $d(A_h) = 2(h-2)$ for $h \geq 3$. Combined with a depth-monotonicity result for induced subgraphs, this realizes every positive integer as an asymmetric depth with increasingly high genus.
 	
 	</details>
+- Pastorek, J. (2026). "Extremely asymmetric graphs and partial automorphisms." In [CSD 11](https://csd11.si/), Kranjska Gora, Slovenia · [Book of Abstracts](https://csd11.si/book-of-abstracts.pdf#page=48), Koper: Slovensko društvo za diskretno in uporabno matematiko, p. 48. [slides](https://csd11.si/slides/01_02_Pastorek.pdf) #graphs #algebra #complex #symmetry #symmetry-breaking
+	<details class="abstract-inline">
+	<summary>Abstract</summary>
+	
+	Although almost all (fullerene) graphs are asymmetric (having no nontrivial global automorphisms), they may still possess local symmetries in the form of isomorphisms between induced subgraphs, i.e., partial automorphisms. We study such local symmetries via *asymmetric depth*, defined in terms of the maximum rank of a nontrivial partial automorphism.
+	
+	We prove a tight upper bound on asymmetric depth in the class of (planar) graphs and identify (planar) graphs attaining the extremal value. It turns out that these extremely asymmetric graphs can belong to interesting graph classes.
+	
+	We demonstrate that any graph achieving general upper bound for asymmetric depth must be a strongly regular graph with parameters $(n, \frac{n-1}{2}, \frac{n-5}{4}, \frac{n-1}{4})$ also known as a *conference graph*. We identified an asymmetric conference graph on 37 vertices that attains these bounds, thereby proving their tightness. It is a graph of the smallest possible order that attains the general bounds.
+	
+	Furthermore, we restate the general bound in terms of the number of edges, which yields stronger bound for sparse graphs. It turns out that duals of IPR fullerenes of $C_{90}$ on 47 vertices can attain maximum asymmetric depth for planar graphs.
+	
+	</details>
 - Pastorek, J. (2025). "Deeply Asymmetric Structures." [Doctoral Colloquia](https://dai.fmph.uniba.sk/w/Doctoral_Colloquia/en) at Comenius University, 8.12.2025 #graphs #algebra #complex
 	<details class="abstract-inline">
 	<summary>Abstract</summary>
 	
 	What are symmetries? Symmetries are typically understood globally: an object is symmetric if it has nontrivial automorphisms—transformations preserving the whole structure. It is well-established that almost all graphs are asymmetric, possessing no “global” symmetries. However, global asymmetry does not imply a lack of structure. Every graph exhibits rich “local” symmetries, which we study using isomorphisms between induced subgraphs, known as partial automorphisms. How far can graphs be from having global symmetries? We investigate this question through the measure of asymmetric depth of graphs defined through the order of the domain of the largest non-trivial partial automorphism. We will report on our progress from previous years. Earlier, we established a new, tight upper bound for the asymmetric depth of any graph. We proved that any graph achieving this bound must be a strongly regular graph. We implemented a parallel algorithm on high-performing cluster Clara for checking asymmetric depth on a high-performance cluster. Using this algorithm, we identified an asymmetric conference graph on 37 vertices that attains this bound, thereby proving its tightness. Given that most real-world networks such as brain networks are sparse due to connection costs, we have begun extending this investigation to sparse graphs where we can improve the general upper bound. For planar graphs, we established a tight upper bound by finding duals of asymmetric fullerenes.
+	
+	</details>
+- Pastorek, J., Jajcayová, T. (2025). "Partial automorphism inverse monoids and Maximal Asymmetric Depth of graphs." At the [Fifth Workshop on Constructions of Expanders and Extremal Graphs](http://euler.doa.fmph.uniba.sk/Austria-Slovakia.html), Smolenice · [List of Abstracts](http://euler.doa.fmph.uniba.sk/abstracts-nov-2025.pdf#page=4) #graphs #algebra #complex #symmetry #symmetry-breaking
+	<details class="abstract-inline">
+	<summary>Abstract</summary>
+	
+	Almost all graphs are asymmetric, possessing no non-trivial global automorphisms, yet all non-trivial graphs contain non-trivial local symmetries and structures which we study using isomorphisms between induced subgraphs, known as partial automorphisms. The set of all partial automorphisms, along with the operations of partial composition and partial inverse of partial maps, forms an inverse monoid, *partial automorphism inverse monoid*. In this talk, we highlight partial automorphism inverse monoids as a natural framework for understanding local symmetry.
+	
+	We investigate the extent of these local symmetries on graphs through the measure of asymmetric depth of graphs defined through the rank of the largest non-trivial partial automorphism. We established a new, tight lower bound for the asymmetric depth of any simple graph $\Gamma$ on $n$ vertices. Any graph achieving this bound must be a strongly regular graph with parameters $(n, \frac{n-1}{2}, \frac{n-5}{4}, \frac{n-1}{4})$ also known as conference graph. We implemented a parallel algorithm for checking asymmetric depth on a high-performance cluster. Using this algorithm, we identified an asymmetric conference graph on 37 vertices that meets this bound, thereby proving its tightness. We also showed that it is one of the smallest possible graphs to meet this bound by checking all asymmetric conference graphs up to 37 vertices.
+	
+	This is joint work with Tatiana Jajcayová.
+	
+	</details>
+- Jajcayová, T., Pastorek, J. (2025). "Asymmetric depth of graphs." In [10th Cracow Conference on Graph Theory](https://www.10ccgt.agh.edu.pl/), Kraków: AGH University of Krakow · [Book of Abstracts](https://www.10ccgt.agh.edu.pl/wp-content/uploads/abstract/abstracts_10ccgt_full.pdf#page=19), p. 19. #graphs #algebra #complex #symmetry #symmetry-breaking
+	<details class="abstract-inline">
+	<summary>Abstract</summary>
+	
+	A partial automorphism of a graph is an isomorphism between its induced subgraphs. The set of all partial automorphisms of a given graph forms an inverse monoid under composition of partial maps and taking partial inverses. In contrast to classical group theory approach to studying symmetries of graphs, where the automorphism group of a graph can be (and almost always is) trivial, the inverse monoid of partial automorphisms of a graph is never trivial. It gives full algebraic description of the graph [1]. In our talk, motivated by the study of partial automorphism inverse monoids of graphs, we investigate symmetries of graphs utilising the measure of asymmetric depth of graphs defined through the rank of the largest nontrivial partial automorphism. We establish a new, tight lower bound for the asymmetric depth of any simple graph $\Gamma$ of order $n$. Any graph achieving this bound must be a strongly regular graph with parameters $(n, \frac{n-1}{2}, \frac{n-5}{4}, \frac{n-1}{4})$ also known as *conference graph*. Via computation performed on a high-performance cluster, we were able to identify an asymmetric conference graph on 37 vertices that meets this bound, thereby proving its tightness. We also show that it is one of the smallest possible graphs to meet this bound.
+	
+	This is joint work with Ján Pastorek.
 	
 	</details>
 - Pastorek, J. (2025). "Partial automorphisms and Asymmetric depth of graphs." 12th PhD Summer School in Discrete Mathematics, Koper, Slovenia #graphs #algebra #complex
@@ -305,6 +338,13 @@ Pastorek, J., Sarto-Jackson, I. "Austrian Roots of Cognitive Science: An Interdi
 	<summary>Abstract</summary>
 
 	Existing narratives often overlook the significant impact of Ernst Mach and the Vienna Circle on the foundations of cognitive science. In this study, we delve into the underexplored influence of Mach's theories on the emergence of cognitive science, employing a unique interdisciplinary approach that blends rigorous argumentation with cutting-edge computational methods in network science and natural language processing. Our findings reveal multiple, previously unrecognized pathways of influence from Mach to pivotal figures in cognitive science, thereby showcasing the efficacy of our combined approach in illuminating the intricate web of intellectual connections. This innovative method offers valuable insights into tracing the potential influences of key thinkers, addressing a longstanding challenge in the history of science arising from the ever-growing corpus of academic literature. To our knowledge, this is one of the first papers to use both citation networks and natural language processing for the investigations of the history of cognitive science.
+
+	</details>
+- Pastorek, J., Sarto-Jackson, I. (2023). "Austrian roots of cognitive science through the ideas of Ernst Mach - Interdisciplinary approach." In [Študentská vedecká konferencia FMFI UK](https://zona.fmph.uniba.sk/fileadmin/fmfi/studentska_vedecka_konferencia/zbierka2023/svk2023_zbornik.pdf#page=242), Bratislava, p. 232. #cogsci #complex #ai
+	<details class="abstract-inline">
+	<summary>Abstract</summary>
+
+	The foundations of cognitive science are often associated with research conducted in the United States and the United Kingdom. However, before the 1940s, Vienna was one of the world's leading intellectual hubs with dominant figures such as Mach, Boltzmann, and Schrödinger, and later became the center of logical positivism regularly hosting Carnap, Schlick, Gödel, Neurath, Tarski, Popper, etc. Therefore, the question arises: how did Austrian philosophers and scientists of the late 19th and early 20th century influence the birth of cognitive science? We explore the influence of Ernst Mach's ideas on the development of cognitive science using a combined argumentative and computational approach. We analyze Mach's work and its connections to founding fathers of cognitive science, and we find evidence of Mach's influence on the foundations of cognitive science through citation networks and natural language processing.
 
 	</details>
 
